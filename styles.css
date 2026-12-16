@@ -239,6 +239,7 @@ button {
   border: none;
   border-radius: var(--radius-pill);
   padding: 7px 10px;
+  font-size: 0.11rem;
   font-size: 1.1rem;
   color: var(--ink-primary);
 }
@@ -283,8 +284,8 @@ button {
   color: var(--accent);
 }
 
-/* ==========================================================================
-   Hero (Mobile-First): Centered Aircraft + Editorial Statement
+/* ===========================================================================
+   Hero (Mobile-First): Asymmetric Top-Left Title + Zoomed Front Aircraft
    ========================================================================== */
 
 .hero {
@@ -465,7 +466,8 @@ button {
 .editorial-copy {
   font-size: 0.98rem;
   color: var(--ink-secondary);
-  max-width: 72ch;
+  width: 100%;
+  max-width: 100%;
   margin: 0 auto;
   line-height: 1.68;
 }
@@ -479,7 +481,7 @@ button {
   margin-bottom: 10px;
 }
 
-/* ==========================================================================
+/* ===========================================================================
    Section 2: Editorial Statement + Notion Spec Ledger (Mobile-First)
    ========================================================================== */
 
@@ -1005,7 +1007,7 @@ button {
     grid-template-columns: 1fr;
     gap: 40px;
     width: 100%;
-    max-width: 100%;
+  max-width: 100%;
   }
 
   .spec-row {
@@ -1045,7 +1047,7 @@ button {
     grid-template-columns: 1fr;
     gap: 36px;
     width: 100%;
-    max-width: 100%;
+  max-width: 100%;
   }
 
   .research-media {
@@ -1094,7 +1096,7 @@ button {
     grid-template-columns: 1fr;
     gap: 32px;
     width: 100%;
-    max-width: 100%;
+  max-width: 100%;
   }
 
   .contact-giant-link {
