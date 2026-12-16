@@ -3,7 +3,6 @@ document.addEventListener("DOMContentLoaded", () => {
   const loader = document.getElementById("loader");
   const skipBtn = document.getElementById("skip-loader");
   const hero = document.getElementById("hero");
-  const heroPlaneWrap = document.getElementById("hero-plane-wrap");
   const navToggle = document.getElementById("nav-toggle");
   const navLinks = document.getElementById("nav-links");
 
@@ -13,17 +12,10 @@ document.addEventListener("DOMContentLoaded", () => {
     if (prefersReducedMotion || typeof Lenis === "undefined") return;
 
     lenis = new Lenis({
-      duration: 1.2,
+      duration: 1.15,
       easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
       smoothWheel: true,
-      touchMultiplier: 1.4,
-    });
-
-    lenis.on("scroll", ({ scroll }) => {
-      if (heroPlaneWrap && scroll < window.innerHeight) {
-        const yOffset = Math.round(scroll * 0.12);
-        heroPlaneWrap.style.transform = `translate3d(0, ${yOffset}px, 0)`;
-      }
+      touchMultiplier: 1.2,
     });
 
     function raf(time) {
