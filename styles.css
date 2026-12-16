@@ -358,39 +358,35 @@ button {
   width: 100%;
   display: flex;
   flex-direction: column;
-  align-items: flex-end;
+  align-items: flex-start;
   justify-content: center;
-  margin: 12px 0 8px;
+  margin: 8px 0 4px;
 }
 
 .hero-behind-statement {
-  position: absolute;
-  inset: 0;
+  position: relative;
   z-index: var(--z-hero-text);
-  display: flex;
-  align-items: center;
-  justify-content: flex-start;
   pointer-events: none;
-  padding: 0 4px;
-  font-size: clamp(1.45rem, 6.2vw, 2.25rem);
-  font-weight: 700;
-  line-height: 1.2;
+  max-width: 24ch;
+  font-size: clamp(1.5rem, 6vw, 2.2rem);
+  font-weight: 800;
+  line-height: 1.18;
   letter-spacing: -0.025em;
-  color: rgba(11, 29, 51, 0.34);
+  color: rgba(11, 29, 51, 0.85);
   text-align: left;
   opacity: 0;
   transform: translateY(18px);
   transition: opacity 0.9s var(--ease-expo) 0.2s, transform 0.9s var(--ease-expo) 0.2s;
 }
 
-/* Mobile: Zoom front/nose of aircraft big in center, hide tail off-screen left */
+/* Mobile: Zoom front/nose of aircraft big in center, overlap bottom ~30% of statement */
 .hero-aircraft-center {
   position: relative;
   z-index: var(--z-plane);
   width: 158vw;
   max-width: none;
   align-self: flex-end;
-  margin: -18px -5vw -14px 0;
+  margin: -28.5vw -5vw -14px 0;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -915,20 +911,19 @@ button {
   }
 
   .hero-behind-statement {
-    justify-content: center;
     text-align: center;
-    max-width: 920px;
+    max-width: 28ch;
     margin: 0 auto;
     padding: 0 24px;
-    font-size: clamp(2.1rem, 4vw, 3.4rem);
-    line-height: 1.15;
-    color: rgba(11, 29, 51, 0.3);
+    font-size: clamp(2.1rem, 3.8vw, 3.25rem);
+    line-height: 1.14;
+    color: rgba(11, 29, 51, 0.85);
   }
 
   .hero-aircraft-center {
     width: min(1040px, 92vw);
     align-self: center;
-    margin: -14px auto -10px;
+    margin: clamp(-168px, -14.8vw, -125px) auto -10px;
   }
 
   .hero-plane {
