@@ -352,9 +352,11 @@ button {
 
 .hero-behind-statement {
   position: relative;
+  top: 12px;
   z-index: var(--z-hero-text);
   pointer-events: none;
-  max-width: 22ch;
+  width: 100%;
+  max-width: 28ch;
   margin: 0 auto;
   font-size: clamp(1.55rem, 6.4vw, 2.25rem);
   font-weight: 800;
@@ -463,7 +465,7 @@ button {
 .editorial-copy {
   font-size: 0.98rem;
   color: var(--ink-secondary);
-  max-width: 58ch;
+  max-width: 72ch;
   margin: 0 auto;
   line-height: 1.68;
 }
@@ -485,7 +487,7 @@ button {
   display: grid;
   grid-template-columns: 1fr;
   gap: 32px;
-  max-width: 780px;
+  max-width: 1120px;
   margin: 0 auto;
   text-align: center;
   align-items: center;
@@ -557,7 +559,7 @@ button {
    ========================================================================== */
 
 .editorial-list {
-  max-width: 780px;
+  max-width: 1120px;
   margin: 0 auto;
   border-top: 1px solid var(--hairline);
 }
@@ -609,7 +611,7 @@ button {
   display: grid;
   grid-template-columns: 1fr;
   gap: 28px;
-  max-width: 780px;
+  max-width: 1120px;
   margin: 0 auto;
   text-align: center;
   justify-items: center;
@@ -618,7 +620,7 @@ button {
 
 .research-media {
   width: 100%;
-  max-width: 660px;
+  max-width: 960px;
   border-radius: var(--radius-media);
   overflow: hidden;
   aspect-ratio: 16 / 10;
@@ -687,7 +689,7 @@ button {
   border-radius: 14px;
   background: var(--bg-sky-mid);
   width: 100%;
-  max-width: 520px;
+  max-width: 680px;
 }
 
 .filter-btn {
@@ -710,7 +712,7 @@ button {
 }
 
 .notion-table {
-  max-width: 920px;
+  max-width: 1120px;
   margin: 0 auto;
   border-top: 1px solid var(--hairline);
 }
@@ -771,7 +773,7 @@ button {
   display: grid;
   grid-template-columns: 1fr;
   gap: 28px;
-  max-width: 720px;
+  max-width: 1120px;
   margin: 0 auto;
   text-align: center;
   justify-items: center;
@@ -782,7 +784,7 @@ button {
   display: grid;
   gap: 8px;
   width: 100%;
-  max-width: 520px;
+  max-width: 680px;
 }
 
 .contact-giant-link {
@@ -937,9 +939,11 @@ button {
 
   .hero-behind-statement {
     position: relative;
+    top: 22px;
     display: block;
     text-align: center;
-    max-width: 26ch;
+    width: 100%;
+    max-width: min(1040px, 88vw);
     margin: 0 auto;
     padding: 0 24px;
     font-size: clamp(2rem, 3.6vw, 3.2rem);
@@ -988,7 +992,7 @@ button {
   .editorial-split {
     grid-template-columns: 1fr;
     gap: 40px;
-    max-width: 780px;
+    max-width: 1120px;
   }
 
   .spec-row {
@@ -1027,7 +1031,7 @@ button {
   .research-split {
     grid-template-columns: 1fr;
     gap: 36px;
-    max-width: 780px;
+    max-width: 1120px;
   }
 
   .research-media {
@@ -1075,7 +1079,7 @@ button {
   .contact-band {
     grid-template-columns: 1fr;
     gap: 32px;
-    max-width: 720px;
+    max-width: 1120px;
   }
 
   .contact-giant-link {
