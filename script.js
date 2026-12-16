@@ -13,7 +13,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (prefersReducedMotion || typeof Lenis === "undefined") return;
 
     lenis = new Lenis({
-      duration: 1.25,
+      duration: 1.2,
       easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
       smoothWheel: true,
       touchMultiplier: 1.4,
@@ -21,9 +21,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
     lenis.on("scroll", ({ scroll }) => {
       if (heroPlaneWrap && scroll < window.innerHeight) {
-        const yOffset = scroll * 0.14;
-        const scale = Math.max(0.88, 1 - scroll * 0.00022);
-        heroPlaneWrap.style.transform = `translate3d(0, ${yOffset}px, 0) scale(${scale})`;
+        const yOffset = Math.round(scroll * 0.12);
+        heroPlaneWrap.style.transform = `translate3d(0, ${yOffset}px, 0)`;
       }
     });
 
