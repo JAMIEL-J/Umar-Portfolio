@@ -24,8 +24,8 @@
   --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
 
   --z-back-sky: 1;
-  --z-plane: 2;
-  --z-hero-text: 3;
+  --z-hero-text: 2;
+  --z-plane: 3;
   --z-header: 40;
   --z-loader: 100;
 }
@@ -251,7 +251,6 @@ button {
   padding: 20px 18px 24px;
   list-style: none;
   background: rgba(245, 249, 252, 0.96);
-  backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--hairline);
   transform: translateY(-10px);
   opacity: 0;
@@ -277,17 +276,16 @@ button {
 }
 
 /* ==========================================================================
-   Hero (Mobile-First): Tight Editorial Framing + Full-Bleed Sky + Big Plane
+   Hero (Mobile-First): Asymmetric Editorial Lockup + Tail-Fin Depth + Spec Bar
    ========================================================================== */
 
 .hero {
   position: relative;
   min-height: 92svh;
-  padding: 96px 16px 40px;
+  padding: 84px 18px 28px;
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
+  justify-content: space-between;
   background: linear-gradient(180deg, var(--bg-sky-top) 0%, var(--bg-sky-mid) 68%, var(--bg-page) 100%);
   overflow: hidden;
 }
@@ -314,9 +312,9 @@ button {
   inset: 0;
   background: linear-gradient(
     180deg,
-    rgba(186, 230, 253, 0.38) 0%,
-    rgba(224, 242, 254, 0.16) 45%,
-    rgba(245, 249, 252, 0.88) 88%,
+    rgba(186, 230, 253, 0.36) 0%,
+    rgba(224, 242, 254, 0.14) 45%,
+    rgba(245, 249, 252, 0.9) 88%,
     var(--bg-page) 100%
   );
 }
@@ -326,51 +324,64 @@ button {
   z-index: var(--z-hero-text);
   width: 100%;
   max-width: 1200px;
+  margin: 0 auto;
+  flex: 1;
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
+  justify-content: space-between;
+  align-items: flex-start;
+  text-align: left;
 }
 
 .hero-top-text {
   position: relative;
   z-index: var(--z-hero-text);
-  margin-bottom: -14px;
+  padding-top: 8px;
 }
 
 .hero-kicker {
   display: block;
-  font-size: 0.78rem;
+  font-size: 0.8rem;
   font-weight: 700;
   line-height: 1.4;
   letter-spacing: 0.14em;
   color: var(--accent);
-  margin-bottom: 6px;
+  margin-bottom: 8px;
   opacity: 0;
   transform: translateY(14px);
   transition: opacity 0.8s var(--ease-expo) 0.1s, transform 0.8s var(--ease-expo) 0.1s;
 }
 
 .hero-display {
-  font-size: clamp(2.5rem, 11vw, 5.4rem);
+  font-size: clamp(3.15rem, 14.5vw, 7.2rem);
   font-weight: 800;
-  line-height: 1.06;
-  letter-spacing: -0.03em;
+  line-height: 0.96;
+  letter-spacing: -0.04em;
   color: var(--ink-primary);
-  text-shadow: 0 6px 28px rgba(255, 255, 255, 0.72);
+  text-shadow: 0 8px 32px rgba(255, 255, 255, 0.65);
   opacity: 0;
   transform: translateY(20px);
   transition: opacity 0.9s var(--ease-expo) 0.2s, transform 0.9s var(--ease-expo) 0.2s;
 }
 
-/* Big balanced plane on mobile: slightly cropped wingtips, centered fuselage */
+.hero-display .name-first,
+.hero-display .name-last {
+  display: block;
+}
+
+.hero-display .name-last {
+  font-weight: 500;
+  color: rgba(11, 29, 51, 0.72);
+}
+
+/* Sweeping big plane overlapping lower edge of title */
 .hero-aircraft-center {
   position: relative;
   z-index: var(--z-plane);
-  width: 124vw;
+  width: 132vw;
   max-width: none;
-  margin: -18px 0 -14px -4vw;
+  align-self: center;
+  margin: -34px 0 -22px -6vw;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -385,23 +396,38 @@ button {
   transition: opacity 1s var(--ease-expo) 0.3s, transform 1s var(--ease-expo) 0.3s;
 }
 
-.hero-subline {
+/* Bottom Editorial Spec Bar */
+.hero-bottom-bar {
   position: relative;
   z-index: var(--z-hero-text);
-  font-size: clamp(0.92rem, 3.8vw, 1.25rem);
-  font-weight: 700;
-  line-height: 1.45;
-  letter-spacing: 0.04em;
-  color: var(--ink-secondary);
-  margin-top: 2px;
+  width: 100%;
+  padding-top: 14px;
+  border-top: 1px solid rgba(11, 29, 51, 0.12);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
   opacity: 0;
   transform: translateY(16px);
   transition: opacity 0.9s var(--ease-expo) 0.42s, transform 0.9s var(--ease-expo) 0.42s;
 }
 
+.hero-subline {
+  font-size: 0.96rem;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--ink-primary);
+}
+
+.hero-location {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+
 .hero.is-entered .hero-kicker,
 .hero.is-entered .hero-display,
-.hero.is-entered .hero-subline {
+.hero.is-entered .hero-bottom-bar {
   opacity: 1;
   transform: translateY(0);
 }
@@ -853,30 +879,42 @@ button {
 
   .hero {
     min-height: 100svh;
-    padding: 96px 24px 56px;
+    padding: 96px 28px 36px;
   }
 
   .hero-top-text {
-    margin-bottom: -8px;
+    padding-top: 12px;
   }
 
   .hero-kicker {
-    font-size: 0.92rem;
+    font-size: 0.9rem;
     letter-spacing: 0.18em;
     margin-bottom: 10px;
   }
 
   .hero-aircraft-center {
-    width: min(1040px, 92vw);
-    margin: -28px auto -20px;
+    width: min(1080px, 88vw);
+    align-self: flex-end;
+    margin: -72px 0 -32px auto;
   }
 
   .hero-plane {
     filter: drop-shadow(0 38px 46px rgba(11, 29, 51, 0.24));
   }
 
+  .hero-bottom-bar {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 18px;
+  }
+
   .hero-subline {
-    margin-top: 6px;
+    font-size: 1.05rem;
+  }
+
+  .hero-location {
+    font-size: 0.9rem;
   }
 
   .section {
@@ -991,7 +1029,7 @@ button {
   .hero-plane,
   .hero-kicker,
   .hero-display,
-  .hero-subline,
+  .hero-bottom-bar,
   .reveal {
     animation: none !important;
     transition: none !important;
