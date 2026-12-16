@@ -487,7 +487,8 @@ button {
   display: grid;
   grid-template-columns: 1fr;
   gap: 32px;
-  max-width: 1120px;
+  width: 100%;
+  max-width: 100%;
   margin: 0 auto;
   text-align: center;
   align-items: center;
@@ -559,7 +560,8 @@ button {
    ========================================================================== */
 
 .editorial-list {
-  max-width: 1120px;
+  width: 100%;
+  max-width: 100%;
   margin: 0 auto;
   border-top: 1px solid var(--hairline);
 }
@@ -611,7 +613,8 @@ button {
   display: grid;
   grid-template-columns: 1fr;
   gap: 28px;
-  max-width: 1120px;
+  width: 100%;
+  max-width: 100%;
   margin: 0 auto;
   text-align: center;
   justify-items: center;
@@ -620,7 +623,7 @@ button {
 
 .research-media {
   width: 100%;
-  max-width: 960px;
+  max-width: 100%;
   border-radius: var(--radius-media);
   overflow: hidden;
   aspect-ratio: 16 / 10;
@@ -633,8 +636,15 @@ button {
   object-fit: cover;
 }
 
+.editorial-lead,
+.research-copy,
+.contact-left {
+  width: 100%;
+}
+
 .leadership-ledger {
-  margin-top: 24px;
+  width: 100%;
+  margin-top: 28px;
   border-top: 1px solid var(--hairline);
 }
 
@@ -689,7 +699,7 @@ button {
   border-radius: 14px;
   background: var(--bg-sky-mid);
   width: 100%;
-  max-width: 680px;
+  max-width: 100%;
 }
 
 .filter-btn {
@@ -712,7 +722,8 @@ button {
 }
 
 .notion-table {
-  max-width: 1120px;
+  width: 100%;
+  max-width: 100%;
   margin: 0 auto;
   border-top: 1px solid var(--hairline);
 }
@@ -773,7 +784,8 @@ button {
   display: grid;
   grid-template-columns: 1fr;
   gap: 28px;
-  max-width: 1120px;
+  width: 100%;
+  max-width: 100%;
   margin: 0 auto;
   text-align: center;
   justify-items: center;
@@ -784,7 +796,7 @@ button {
   display: grid;
   gap: 8px;
   width: 100%;
-  max-width: 680px;
+  max-width: 100%;
 }
 
 .contact-giant-link {
@@ -992,7 +1004,8 @@ button {
   .editorial-split {
     grid-template-columns: 1fr;
     gap: 40px;
-    max-width: 1120px;
+    width: 100%;
+    max-width: 100%;
   }
 
   .spec-row {
@@ -1031,7 +1044,8 @@ button {
   .research-split {
     grid-template-columns: 1fr;
     gap: 36px;
-    max-width: 1120px;
+    width: 100%;
+    max-width: 100%;
   }
 
   .research-media {
@@ -1079,7 +1093,8 @@ button {
   .contact-band {
     grid-template-columns: 1fr;
     gap: 32px;
-    max-width: 1120px;
+    width: 100%;
+    max-width: 100%;
   }
 
   .contact-giant-link {
