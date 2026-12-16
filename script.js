@@ -2,7 +2,8 @@ document.addEventListener("DOMContentLoaded", () => {
   const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const loader = document.getElementById("loader");
   const skipBtn = document.getElementById("skip-loader");
-  const heroPlane = document.getElementById("hero-plane");
+  const hero = document.getElementById("hero");
+  const heroPlaneWrap = document.getElementById("hero-plane-wrap");
   const navToggle = document.getElementById("nav-toggle");
   const navLinks = document.getElementById("nav-links");
 
@@ -19,10 +20,10 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
     lenis.on("scroll", ({ scroll }) => {
-      if (heroPlane && scroll < window.innerHeight) {
-        const yOffset = scroll * 0.12;
-        const scale = Math.max(0.9, 1 - scroll * 0.00018);
-        heroPlane.style.transform = `translate3d(0, ${yOffset}px, 0) scale(${scale})`;
+      if (heroPlaneWrap && scroll < window.innerHeight) {
+        const yOffset = scroll * 0.14;
+        const scale = Math.max(0.88, 1 - scroll * 0.00022);
+        heroPlaneWrap.style.transform = `translate3d(0, ${yOffset}px, 0) scale(${scale})`;
       }
     });
 
@@ -37,6 +38,9 @@ document.addEventListener("DOMContentLoaded", () => {
     if (!loader || loader.classList.contains("is-done")) return;
     loader.classList.add("is-done");
     document.body.classList.remove("is-loading");
+    if (hero) {
+      requestAnimationFrame(() => hero.classList.add("is-entered"));
+    }
     initLenis();
   }
 
@@ -95,7 +99,7 @@ document.addEventListener("DOMContentLoaded", () => {
           }
         });
       },
-      { threshold: 0.12, rootMargin: "0px 0px -36px 0px" }
+      { threshold: 0.05, rootMargin: "0px 0px -32px 0px" }
     );
     revealEls.forEach((el) => observer.observe(el));
   }

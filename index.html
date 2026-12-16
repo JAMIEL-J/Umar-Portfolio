@@ -6,20 +6,19 @@
   <title>Mohammed Umar | Aviation Management</title>
   <meta name="description" content="Portfolio of Mohammed Umar, BBA Aviation Management student specializing in airport operations, ground handling, passenger service, and aviation safety." />
 
+  <!-- Local Styles First (Never Blocked by External CDNs) -->
+  <link rel="stylesheet" href="styles.css?v=4" />
+
   <!-- Manrope Font -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
-  <!-- Phosphor Icons -->
-  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css" />
-
-  <!-- Lenis Smooth Scroll -->
-  <link rel="stylesheet" href="https://unpkg.com/lenis@1.1.18/dist/lenis.css" />
-  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js" defer></script>
-
-  <link rel="stylesheet" href="styles.css?v=2" />
-  <script src="script.js?v=2" defer></script>
+  <!-- Phosphor Icons & Lenis Smooth Scroll (jsDelivr CDN) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.css" />
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+  <script src="script.js?v=4" defer></script>
 </head>
 <body class="is-loading">
 
@@ -60,26 +59,33 @@
 
   <main id="main-content">
 
-    <!-- Section 1: Centered Hero Aircraft in Front of Minimal Uppercase Text (No CTAs) -->
+    <!-- Section 1: Name on Top, Zoomed Hero Aircraft in Center, Subtitle Below + Sky Photo Behind -->
     <section id="hero" class="hero">
       <div class="hero-sky-bg" aria-hidden="true">
-        <div class="sky-haze sky-haze-1"></div>
-        <div class="sky-haze sky-haze-2"></div>
-      </div>
-
-      <div class="hero-backdrop-text" aria-label="Mohammed Umar, BBA Aviation Management">
-        <span class="hero-kicker">BBA AVIATION MANAGEMENT</span>
-        <h1 class="hero-display">MOHAMMED<br />UMAR</h1>
-        <p class="hero-subline">GROUND STAFF &amp; PASSENGER OPERATIONS</p>
-      </div>
-
-      <div class="hero-aircraft-center">
         <img
-          src="assets/hero.png"
-          alt="Emirates Airbus A380 centered in flight"
-          class="hero-plane"
-          id="hero-plane"
+          src="https://images.unsplash.com/photo-1447637901058-b83bea0e56c5?auto=format&fit=crop&w=1800&q=80"
+          alt=""
+          class="hero-sky-photo"
         />
+        <div class="hero-sky-overlay"></div>
+      </div>
+
+      <div class="hero-stack">
+        <div class="hero-top-text">
+          <span class="hero-kicker">BBA AVIATION MANAGEMENT</span>
+          <h1 class="hero-display">MOHAMMED UMAR</h1>
+        </div>
+
+        <div class="hero-aircraft-center" id="hero-plane-wrap">
+          <img
+            src="assets/hero.png"
+            alt="Emirates Airbus A380 centered in flight"
+            class="hero-plane"
+            id="hero-plane"
+          />
+        </div>
+
+        <p class="hero-subline">GROUND STAFF &amp; PASSENGER OPERATIONS</p>
       </div>
     </section>
 
