@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohammed Umar | Aviation Management Portfolio</title>
+  <meta name="description" content="Portfolio of Mohammed Umar, BBA Aviation Management student specializing in airport operations, ground handling, passenger service, and aviation safety." />
+
+  <!-- Manrope Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Phosphor Icons -->
+  <script src="https://unpkg.com/@phosphor-icons/react@2.1.1/dist/umd/index.js" defer></script>
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css" />
+
+  <!-- Lenis Smooth Scroll -->
+  <link rel="stylesheet" href="https://unpkg.com/lenis@1.1.18/dist/lenis.css" />
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js" defer></script>
+
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body class="is-loading">
+
+  <!-- Sky-Blue Intro Loader: Front-facing aircraft approaches camera and fades out -->
+  <div id="loader" class="loader" role="status" aria-live="polite" aria-label="Loading portfolio">
+    <div class="loader-clouds" aria-hidden="true">
+      <div class="cloud cloud-1"></div>
+      <div class="cloud cloud-2"></div>
+      <div class="cloud cloud-3"></div>
+    </div>
+
+    <div class="loader-stage">
+      <div class="loader-plane-wrap">
+        <img src="assets/loader.png" alt="Emirates Airbus A380 approaching head-on" class="loader-plane" />
+      </div>
+      <div class="loader-hud">
+        <span class="loader-status">CLEARED FOR TAKEOFF</span>
+        <div class="loader-bar" aria-hidden="true">
+          <div class="loader-bar-fill"></div>
+        </div>
+      </div>
+    </div>
+
+    <button id="skip-loader" class="skip-loader" type="button">Skip Intro</button>
+  </div>
+
+  <!-- Single-line Navigation -->
+  <header class="site-header" id="site-header">
+    <nav class="nav-inner" aria-label="Primary Navigation">
+      <a href="#hero" class="brand" data-scroll-to="#hero">
+        <i class="ph ph-airplane-takeoff" aria-hidden="true"></i>
+        <span>Mohammed Umar</span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation menu">
+        <i class="ph ph-list" aria-hidden="true"></i>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#profile" data-scroll-to="#profile">Profile</a></li>
+        <li><a href="#experience" data-scroll-to="#experience">Internships</a></li>
+        <li><a href="#research" data-scroll-to="#research">Research</a></li>
+        <li><a href="#credentials" data-scroll-to="#credentials">Credentials</a></li>
+        <li><a href="#contact" class="nav-cta" data-scroll-to="#contact">Contact Umar</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- Section 1: Centered Sky-Themed Hero -->
+    <section id="hero" class="hero">
+      <div class="hero-sky-bg" aria-hidden="true">
+        <div class="sky-cloud sky-cloud-left"></div>
+        <div class="sky-cloud sky-cloud-right"></div>
+        <div class="sky-horizon-glow"></div>
+      </div>
+
+      <div class="container hero-content">
+        <span class="eyebrow">BBA Aviation Management</span>
+        <h1 class="hero-title">Ready for Takeoff in Airport &amp; Airline Operations</h1>
+        <p class="hero-subtext">
+          Ground handling, passenger service, and aviation safety training from Jamal Mohamed College, MH Cockpit, and COLTE.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary" data-scroll-to="#contact">
+            <span>Contact Umar</span>
+            <i class="ph ph-arrow-right" aria-hidden="true"></i>
+          </a>
+          <a href="#experience" class="btn btn-secondary" data-scroll-to="#experience">
+            <span>Explore Experience</span>
+          </a>
+        </div>
+
+        <div class="hero-aircraft-stage">
+          <div class="aircraft-shadow" aria-hidden="true"></div>
+          <img
+            src="assets/hero.png"
+            alt="Emirates Airbus A380 in flight"
+            class="hero-plane"
+            id="hero-plane"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Profile & Readiness Metrics (Asymmetric 2-Column) -->
+    <section id="profile" class="section profile-section">
+      <div class="container">
+        <div class="profile-grid">
+          <div class="profile-copy reveal">
+            <h2 class="section-title">Service-focused, safety-trained, and ready to join immediately.</h2>
+            <p class="body-text">
+              I am a third-year BBA Aviation Management student at Jamal Mohamed College (Autonomous), Tiruchirappalli, preparing for entry-level Ground Staff and Customer Service roles. My training spans airport operations, inflight procedures, logistics simulation, and corporate grooming, backed by student leadership as Department Joint Secretary.
+            </p>
+            <div class="profile-meta-pills">
+              <span class="info-pill"><i class="ph ph-map-pin" aria-hidden="true"></i> Tiruchirappalli, India</span>
+              <span class="info-pill"><i class="ph ph-globe" aria-hidden="true"></i> Open to Relocation</span>
+              <span class="info-pill"><i class="ph ph-clock" aria-hidden="true"></i> Immediate Joiner</span>
+            </div>
+          </div>
+
+          <div class="metrics-stack reveal" style="--delay: 120ms;">
+            <div class="metric-tile">
+              <span class="metric-value">2027</span>
+              <span class="metric-label">BBA Aviation Management, Jamal Mohamed College</span>
+            </div>
+            <div class="metric-tile">
+              <span class="metric-value">2</span>
+              <span class="metric-label">Industry Internships at MH Cockpit and COLTE</span>
+            </div>
+            <div class="metric-tile">
+              <span class="metric-value">8</span>
+              <span class="metric-label">Aviation, Logistics &amp; Design Certifications</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Practical Exposure & Internships (2-Column Contrasting Cards) -->
+    <section id="experience" class="section experience-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Aviation Training &amp; Internships</h2>
+          <p class="section-subtitle">Hands-on operational exposure across airline procedures, safety compliance, and supply chain logistics in Chennai.</p>
+        </div>
+
+        <div class="internship-grid">
+          <article class="internship-card reveal">
+            <div class="card-top">
+              <div class="card-icon">
+                <i class="ph ph-airplane-in-flight" aria-hidden="true"></i>
+              </div>
+              <span class="card-tag">Chennai, India</span>
+            </div>
+            <h3 class="card-title">MH Cockpit</h3>
+            <p class="card-role">Aviation Operations Intern</p>
+            <ul class="card-list">
+              <li>Trained in airline operations and inflight training procedures.</li>
+              <li>Studied aviation safety practices for airport and cabin environments.</li>
+              <li>Analyzed airline network planning and operational scheduling.</li>
+              <li>Completed professional grooming, leadership, and passenger-service readiness.</li>
+            </ul>
+          </article>
+
+          <article class="internship-card reveal" style="--delay: 120ms;">
+            <div class="card-top">
+              <div class="card-icon">
+                <i class="ph ph-package" aria-hidden="true"></i>
+              </div>
+              <span class="card-tag">Chennai, India</span>
+            </div>
+            <h3 class="card-title">COLTE</h3>
+            <p class="card-role">Logistics Training Intern (Centre of Logistics Training for Excellence)</p>
+            <ul class="card-list">
+              <li>Gained practical understanding of logistics and supply chain operations.</li>
+              <li>Examined warehouse management workflows used in cargo handling.</li>
+              <li>Participated in live warehouse simulation exercises covering core operations.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Research Spotlight & Leadership -->
+    <section id="research" class="section research-section">
+      <div class="container">
+        <div class="research-spotlight reveal">
+          <div class="research-badge">
+            <i class="ph ph-article" aria-hidden="true"></i>
+            <span>Academic Research Paper</span>
+          </div>
+          <h2 class="research-title">Drone Integration in Airport Operations</h2>
+          <p class="research-desc">
+            Analysed the integration of unmanned aircraft systems (UAS) into modern airport environments, focusing on airside inspection workflows, perimeter security, aviation safety protocols, and regulatory compliance.
+          </p>
+          <div class="research-tags">
+            <span>Airside Inspection</span>
+            <span>Perimeter Security</span>
+            <span>Aviation Safety</span>
+            <span>Regulatory Compliance</span>
+          </div>
+        </div>
+
+        <div class="leadership-row">
+          <div class="leadership-item reveal">
+            <div class="leadership-icon">
+              <i class="ph ph-users-three" aria-hidden="true"></i>
+            </div>
+            <div>
+              <h3>Department Joint Secretary</h3>
+              <p class="leadership-date">2024 - Present</p>
+              <p>Serving in a student leadership capacity for the BBA Aviation Management department, coordinating student initiatives and departmental activities.</p>
+            </div>
+          </div>
+
+          <div class="leadership-item reveal" style="--delay: 120ms;">
+            <div class="leadership-icon">
+              <i class="ph ph-microphone-stage" aria-hidden="true"></i>
+            </div>
+            <div>
+              <h3>International Conference Coordinator</h3>
+              <p class="leadership-date">2025 - Present</p>
+              <p>Collaborating with faculty members and organizing committees to plan and execute international aviation management conferences.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Interactive Credentials (Competencies, Certifications, Conferences) -->
+    <section id="credentials" class="section credentials-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Competencies &amp; Credentials</span>
+          <h2 class="section-title">Skills, Certifications &amp; Conferences</h2>
+        </div>
+
+        <div class="tabs-bar reveal" role="tablist" aria-label="Credential categories">
+          <button class="tab-btn is-active" type="button" role="tab" aria-selected="true" aria-controls="panel-competencies" data-tab="competencies">
+            Core Competencies
+          </button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" aria-controls="panel-certifications" data-tab="certifications">
+            Certifications (8)
+          </button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" aria-controls="panel-conferences" data-tab="conferences">
+            Conferences &amp; Honors
+          </button>
+        </div>
+
+        <!-- Tab 1: Core Competencies -->
+        <div id="panel-competencies" class="tab-panel is-active" role="tabpanel">
+          <div class="competency-grid">
+            <div class="comp-card">
+              <h3><i class="ph ph-compass" aria-hidden="true"></i> Aviation Knowledge</h3>
+              <p>Airport Operations, Airline Operations, Ground Handling, Aviation Safety, Inflight Training, Airline Network Planning.</p>
+            </div>
+            <div class="comp-card">
+              <h3><i class="ph ph-handshake" aria-hidden="true"></i> Passenger Service</h3>
+              <p>Passenger Support, Service Awareness, Professional Etiquette, Corporate Grooming, Customer-Facing Readiness.</p>
+            </div>
+            <div class="comp-card">
+              <h3><i class="ph ph-chats-circle" aria-hidden="true"></i> Communication &amp; Teamwork</h3>
+              <p>Verbal Communication, Interpersonal Skills, Team Coordination, Event Coordination, Decision-Making.</p>
+            </div>
+            <div class="comp-card">
+              <h3><i class="ph ph-desktop" aria-hidden="true"></i> Logistics &amp; Technology</h3>
+              <p>Supply Chain Basics, Warehouse Operations, MS Office, Web Development Basics (HTML).</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 2: Certifications -->
+        <div id="panel-certifications" class="tab-panel" role="tabpanel" hidden>
+          <div class="cert-grid">
+            <div class="cert-card">
+              <span class="cert-year">2026</span>
+              <h3>Aviation Foundation</h3>
+              <p>InternAVIA, Elite World Services Limited</p>
+            </div>
+            <div class="cert-card">
+              <span class="cert-year">2026</span>
+              <h3>Style, Elegance and Professionalism Training (Grade A)</h3>
+              <p>Value Added Course</p>
+            </div>
+            <div class="cert-card">
+              <span class="cert-year">2026</span>
+              <h3>Enterprise Design Thinking Practitioner</h3>
+              <p>IBM SkillsBuild</p>
+            </div>
+            <div class="cert-card">
+              <span class="cert-year">2025</span>
+              <h3>Professional Grooming &amp; Etiquette for Aviation Professionals</h3>
+              <p>MH Cockpit</p>
+            </div>
+            <div class="cert-card">
+              <span class="cert-year">2025</span>
+              <h3>Logistics Literacy Program</h3>
+              <p>Logistics Sector Skill Council</p>
+            </div>
+            <div class="cert-card">
+              <span class="cert-year">2025</span>
+              <h3>Fundamentals of Model Aviation (Grade B)</h3>
+              <p>Value Added Course</p>
+            </div>
+            <div class="cert-card">
+              <span class="cert-year">2025</span>
+              <h3>Application Development Certification</h3>
+              <p>Jeram Education Trust</p>
+            </div>
+            <div class="cert-card">
+              <span class="cert-year">2025</span>
+              <h3>English for Everyday Life (3-Day Workshop)</h3>
+              <p>Jamal Mohamed College</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 3: Conferences & Honors -->
+        <div id="panel-conferences" class="tab-panel" role="tabpanel" hidden>
+          <div class="conference-grid">
+            <div class="conf-card">
+              <span class="cert-year">Sep 2025</span>
+              <h3>Global Trends in Aviation Management</h3>
+              <p>International Conference at Jamal Mohamed College (Autonomous), 4 September 2025.</p>
+            </div>
+            <div class="conf-card">
+              <span class="cert-year">2025</span>
+              <h3>AERO ENVIRO 2025 (ICAER-2025)</h3>
+              <p>International conference focused on aviation and environmental themes.</p>
+            </div>
+            <div class="conf-card">
+              <span class="cert-year">Oct 2024</span>
+              <h3>Navigating the Future of Aviation</h3>
+              <p>Innovation, Sustainability and Efficiency conference at Jamal Mohamed College (Autonomous), 23 October 2024.</p>
+            </div>
+            <div class="conf-card highlight">
+              <span class="cert-year">Achievement</span>
+              <h3>Grade A in Professional Etiquette</h3>
+              <p>Secured Grade A in the department value-added course on professional etiquette and corporate grooming.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Contact & Flight Dispatch Band -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-copy">
+            <h2 class="section-title">Available for Ground Staff &amp; Customer Service Roles</h2>
+            <p class="body-text">
+              Immediate joiner based in Tiruchirappalli, Tamil Nadu, open to relocation across domestic and international hubs. Fluent in Tamil, intermediate in English, and basic Hindi.
+            </p>
+          </div>
+
+          <div class="contact-details">
+            <a href="mailto:umaraahil23@gmail.com" class="contact-link">
+              <i class="ph ph-envelope-simple" aria-hidden="true"></i>
+              <span>umaraahil23@gmail.com</span>
+            </a>
+            <a href="tel:+917904114593" class="contact-link">
+              <i class="ph ph-phone" aria-hidden="true"></i>
+              <span>+91 7904114593</span>
+            </a>
+            <div class="contact-meta">
+              <span><i class="ph ph-translate" aria-hidden="true"></i> Tamil (Fluent), English (Intermediate), Hindi (Basic)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Mohammed Umar · BBA Aviation Management</p>
+      <p>Tiruchirappalli, Tamil Nadu, India</p>
+    </div>
+  </footer>
+
+</body>
+</html>
