@@ -192,7 +192,7 @@ button {
 }
 
 /* ==========================================================================
-   Mobile-First Navigation (Drawer by Default, Inline on >= 768px)
+   Mobile-First Navigation (Seamless Sky Glass)
    ========================================================================== */
 
 .site-header {
@@ -201,13 +201,13 @@ button {
   left: 0;
   right: 0;
   z-index: var(--z-header);
-  height: 60px;
+  height: 58px;
   display: flex;
   align-items: center;
-  background: rgba(245, 249, 252, 0.92);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  border-bottom: 1px solid var(--hairline);
+  background: rgba(207, 233, 250, 0.58);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(11, 29, 51, 0.06);
 }
 
 .nav-inner {
@@ -221,7 +221,7 @@ button {
 }
 
 .brand {
-  font-size: 0.8rem;
+  font-size: 0.78rem;
   font-weight: 800;
   letter-spacing: 0.12em;
   color: var(--ink-primary);
@@ -231,17 +231,17 @@ button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: transparent;
-  border: 1px solid var(--hairline);
-  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.55);
+  border: 1px solid rgba(11, 29, 51, 0.1);
+  border-radius: 10px;
   padding: 6px 8px;
-  font-size: 1.2rem;
+  font-size: 1.15rem;
   color: var(--ink-primary);
 }
 
 .nav-links {
   position: fixed;
-  top: 60px;
+  top: 58px;
   left: 0;
   right: 0;
   display: flex;
@@ -250,7 +250,8 @@ button {
   gap: 16px;
   padding: 20px 18px 24px;
   list-style: none;
-  background: rgba(255, 255, 255, 0.97);
+  background: rgba(245, 249, 252, 0.96);
+  backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--hairline);
   transform: translateY(-10px);
   opacity: 0;
@@ -276,14 +277,15 @@ button {
 }
 
 /* ==========================================================================
-   Hero (Mobile-First): Daytime Sky Backdrop, Top Name, Big Plane, Bottom Subtitle
+   Hero (Mobile-First): Tight Editorial Framing + Full-Bleed Sky + Big Plane
    ========================================================================== */
 
 .hero {
   position: relative;
-  min-height: 100svh;
-  padding: 88px 16px 44px;
+  min-height: 92svh;
+  padding: 96px 16px 40px;
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
   background: linear-gradient(180deg, var(--bg-sky-top) 0%, var(--bg-sky-mid) 68%, var(--bg-page) 100%);
@@ -302,9 +304,9 @@ button {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 40%;
-  opacity: 0.56;
-  filter: saturate(1.1) brightness(1.08);
+  object-position: center 42%;
+  opacity: 0.72;
+  filter: saturate(1.12) brightness(1.06);
 }
 
 .hero-sky-overlay {
@@ -312,8 +314,8 @@ button {
   inset: 0;
   background: linear-gradient(
     180deg,
-    rgba(224, 242, 254, 0.62) 0%,
-    rgba(232, 244, 252, 0.26) 46%,
+    rgba(186, 230, 253, 0.38) 0%,
+    rgba(224, 242, 254, 0.16) 45%,
     rgba(245, 249, 252, 0.88) 88%,
     var(--bg-page) 100%
   );
@@ -329,46 +331,46 @@ button {
   align-items: center;
   justify-content: center;
   text-align: center;
-  gap: 16px;
 }
 
 .hero-top-text {
   position: relative;
   z-index: var(--z-hero-text);
+  margin-bottom: -14px;
 }
 
 .hero-kicker {
   display: block;
-  font-size: 0.84rem;
+  font-size: 0.78rem;
   font-weight: 700;
   line-height: 1.4;
   letter-spacing: 0.14em;
   color: var(--accent);
-  margin-bottom: 10px;
+  margin-bottom: 6px;
   opacity: 0;
-  transform: translateY(16px);
+  transform: translateY(14px);
   transition: opacity 0.8s var(--ease-expo) 0.1s, transform 0.8s var(--ease-expo) 0.1s;
 }
 
 .hero-display {
-  font-size: clamp(2.4rem, 10.5vw, 5.4rem);
+  font-size: clamp(2.5rem, 11vw, 5.4rem);
   font-weight: 800;
-  line-height: 1.08;
+  line-height: 1.06;
   letter-spacing: -0.03em;
   color: var(--ink-primary);
-  text-shadow: 0 8px 32px rgba(255, 255, 255, 0.78);
+  text-shadow: 0 6px 28px rgba(255, 255, 255, 0.72);
   opacity: 0;
-  transform: translateY(22px);
+  transform: translateY(20px);
   transition: opacity 0.9s var(--ease-expo) 0.2s, transform 0.9s var(--ease-expo) 0.2s;
 }
 
-/* Big plane on mobile (slightly cropped at edges is intentional) */
+/* Big balanced plane on mobile: slightly cropped wingtips, centered fuselage */
 .hero-aircraft-center {
   position: relative;
   z-index: var(--z-plane);
-  width: 120vw;
+  width: 124vw;
   max-width: none;
-  margin: 4px 0;
+  margin: -18px 0 -14px -4vw;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -377,23 +379,23 @@ button {
 .hero-plane {
   width: 100%;
   height: auto;
-  filter: drop-shadow(0 28px 36px rgba(11, 29, 51, 0.22));
+  filter: drop-shadow(0 28px 34px rgba(11, 29, 51, 0.22));
   opacity: 0;
-  transform: scale(0.88);
+  transform: scale(0.9);
   transition: opacity 1s var(--ease-expo) 0.3s, transform 1s var(--ease-expo) 0.3s;
 }
 
 .hero-subline {
   position: relative;
   z-index: var(--z-hero-text);
-  font-size: clamp(0.95rem, 3.6vw, 1.25rem);
+  font-size: clamp(0.92rem, 3.8vw, 1.25rem);
   font-weight: 700;
-  line-height: 1.5;
-  letter-spacing: 0.06em;
+  line-height: 1.45;
+  letter-spacing: 0.04em;
   color: var(--ink-secondary);
-  margin-top: 6px;
+  margin-top: 2px;
   opacity: 0;
-  transform: translateY(18px);
+  transform: translateY(16px);
   transition: opacity 0.9s var(--ease-expo) 0.42s, transform 0.9s var(--ease-expo) 0.42s;
 }
 
@@ -414,7 +416,7 @@ button {
    ========================================================================== */
 
 .section {
-  padding: 56px 0;
+  padding: 52px 0;
 }
 
 .display-statement {
@@ -819,6 +821,7 @@ button {
     gap: 32px;
     padding: 0;
     background: transparent;
+    backdrop-filter: none;
     border-bottom: none;
     transform: none;
     opacity: 1;
@@ -849,26 +852,31 @@ button {
   }
 
   .hero {
+    min-height: 100svh;
     padding: 96px 24px 56px;
   }
 
-  .hero-stack {
-    gap: 18px;
+  .hero-top-text {
+    margin-bottom: -8px;
   }
 
   .hero-kicker {
     font-size: 0.92rem;
     letter-spacing: 0.18em;
-    margin-bottom: 12px;
+    margin-bottom: 10px;
   }
 
   .hero-aircraft-center {
     width: min(1040px, 92vw);
-    margin: -10px auto -6px;
+    margin: -28px auto -20px;
   }
 
   .hero-plane {
     filter: drop-shadow(0 38px 46px rgba(11, 29, 51, 0.24));
+  }
+
+  .hero-subline {
+    margin-top: 6px;
   }
 
   .section {
