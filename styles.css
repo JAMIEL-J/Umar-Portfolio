@@ -367,14 +367,16 @@ button {
   transition: opacity 0.9s var(--ease-expo) 0.15s, transform 0.9s var(--ease-expo) 0.15s;
 }
 
-/* Mobile: Centered aircraft, ~5% reduced zoom */
+/* Mobile: Truly centered aircraft, ~5% reduced zoom */
 .hero-aircraft-center {
   position: relative;
+  left: 50%;
+  transform: translateX(-50%);
   z-index: var(--z-plane);
-  width: 155vw;
+  width: 150vw;
   max-width: none;
-  align-self: center;
-  margin: -25vw 0 -14px;
+  align-self: flex-start;
+  margin: -24vw 0 -14px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -934,26 +936,26 @@ button {
   }
 
   .hero-behind-statement {
-    position: absolute;
-    inset: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    position: relative;
+    display: block;
     text-align: center;
     max-width: 26ch;
     margin: 0 auto;
     padding: 0 24px;
-    font-size: clamp(2.2rem, 4vw, 3.45rem);
+    font-size: clamp(2rem, 3.6vw, 3.2rem);
     line-height: 1.14;
-    color: rgba(11, 29, 51, 0.72);
+    color: rgba(11, 29, 51, 0.85);
   }
 
-  /* Centered desktop plane, ~5% reduced zoom */
+  /* Truly centered desktop plane, ~5% reduced zoom, 60/40 overlap on text */
   .hero-aircraft-center {
-    width: 106vw;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 104vw;
     max-width: none;
-    align-self: center;
-    margin: 0 auto -14px;
+    align-self: flex-start;
+    margin: -17.5vw 0 -16px;
   }
 
   .hero-plane {
