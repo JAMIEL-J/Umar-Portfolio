@@ -239,7 +239,6 @@ button {
   border: none;
   border-radius: var(--radius-pill);
   padding: 7px 10px;
-  font-size: 0.11rem;
   font-size: 1.1rem;
   color: var(--ink-primary);
 }
@@ -284,7 +283,7 @@ button {
   color: var(--accent);
 }
 
-/* ===========================================================================
+/* ==========================================================================
    Hero (Mobile-First): Asymmetric Top-Left Title + Zoomed Front Aircraft
    ========================================================================== */
 
@@ -472,6 +471,42 @@ button {
   line-height: 1.68;
 }
 
+.cta-row {
+  display: flex;
+  justify-content: center;
+  margin-top: 22px;
+}
+
+.resume-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 24px;
+  border-radius: var(--radius-pill);
+  background: var(--accent);
+  color: #ffffff;
+  font-size: 0.92rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  box-shadow: 0 8px 20px rgba(2, 132, 199, 0.22);
+  transition: transform 0.25s var(--ease-expo), background-color 0.2s ease, box-shadow 0.25s var(--ease-expo);
+}
+
+.resume-cta i {
+  font-size: 1.05rem;
+}
+
+.resume-cta:hover {
+  background: #0369a1;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px rgba(2, 132, 199, 0.28);
+}
+
+.resume-cta:active {
+  transform: translateY(0);
+}
+
 .eyebrow {
   display: block;
   font-size: 0.82rem;
@@ -481,7 +516,7 @@ button {
   margin-bottom: 10px;
 }
 
-/* ===========================================================================
+/* ==========================================================================
    Section 2: Editorial Statement + Notion Spec Ledger (Mobile-First)
    ========================================================================== */
 
@@ -1007,7 +1042,7 @@ button {
     grid-template-columns: 1fr;
     gap: 40px;
     width: 100%;
-  max-width: 100%;
+    max-width: 100%;
   }
 
   .spec-row {
@@ -1047,7 +1082,7 @@ button {
     grid-template-columns: 1fr;
     gap: 36px;
     width: 100%;
-  max-width: 100%;
+    max-width: 100%;
   }
 
   .research-media {
@@ -1096,7 +1131,7 @@ button {
     grid-template-columns: 1fr;
     gap: 32px;
     width: 100%;
-  max-width: 100%;
+    max-width: 100%;
   }
 
   .contact-giant-link {
